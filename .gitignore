@@ -1,0 +1,26 @@
+# BẮT BUỘC BỎ QUA - Các thư mục tự sinh của Cocos Creator
+library/
+temp/
+local/
+profiles/
+build/
+extension-temp/
+
+# Log files
+*.log
+*.log.*
+
+# Node.js (Nếu dự án của bạn có dùng npm để cài thư viện ngoài)
+node_modules/
+
+# Hệ điều hành macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Hệ điều hành Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
