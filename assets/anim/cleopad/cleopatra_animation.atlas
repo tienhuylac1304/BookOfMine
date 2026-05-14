@@ -1,0 +1,349 @@
+
+cleopatra_animation.png
+size: 2048, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+arm_L
+  rotate: true
+  xy: 684, 509
+  size: 148, 524
+  orig: 148, 524
+  offset: 0, 0
+  index: -1
+back_hair_1
+  rotate: true
+  xy: 1093, 79
+  size: 170, 294
+  orig: 170, 294
+  offset: 0, 0
+  index: -1
+back_hair_2
+  rotate: true
+  xy: 918, 358
+  size: 149, 289
+  orig: 149, 289
+  offset: 0, 0
+  index: -1
+back_hair_3
+  rotate: false
+  xy: 1389, 26
+  size: 129, 223
+  orig: 129, 223
+  offset: 0, 0
+  index: -1
+back_hair_5
+  rotate: false
+  xy: 2, 90
+  size: 275, 384
+  orig: 275, 384
+  offset: 0, 0
+  index: -1
+back_hair_6
+  rotate: false
+  xy: 2, 476
+  size: 281, 546
+  orig: 281, 546
+  offset: 0, 0
+  index: -1
+back_hair_8
+  rotate: false
+  xy: 1602, 681
+  size: 327, 341
+  orig: 327, 341
+  offset: 0, 0
+  index: -1
+belly
+  rotate: true
+  xy: 625, 231
+  size: 276, 291
+  orig: 276, 291
+  offset: 0, 0
+  index: -1
+belt_jewellery
+  rotate: true
+  xy: 1708, 277
+  size: 89, 143
+  orig: 89, 143
+  offset: 0, 0
+  index: -1
+belt_jewellery_add
+  rotate: true
+  xy: 1853, 277
+  size: 89, 143
+  orig: 89, 143
+  offset: 0, 0
+  index: -1
+belt_jewellery_bottom
+  rotate: false
+  xy: 625, 518
+  size: 53, 79
+  orig: 53, 79
+  offset: 0, 0
+  index: -1
+belt_jewellery_bottom_add
+  rotate: false
+  xy: 142, 9
+  size: 53, 79
+  orig: 53, 79
+  offset: 0, 0
+  index: -1
+braslet_add
+  rotate: true
+  xy: 1520, 2
+  size: 90, 100
+  orig: 90, 100
+  offset: 0, 0
+  index: -1
+breast
+  rotate: false
+  xy: 285, 292
+  size: 338, 305
+  orig: 338, 305
+  offset: 0, 0
+  index: -1
+chest
+  rotate: false
+  xy: 285, 599
+  size: 397, 423
+  orig: 397, 423
+  offset: 0, 0
+  index: -1
+earring_L
+  rotate: true
+  xy: 608, 9
+  size: 39, 170
+  orig: 39, 170
+  offset: 0, 0
+  index: -1
+earring_L_add
+  rotate: true
+  xy: 1093, 38
+  size: 39, 170
+  orig: 39, 170
+  offset: 0, 0
+  index: -1
+earring_R
+  rotate: true
+  xy: 1828, 576
+  size: 54, 112
+  orig: 54, 112
+  offset: 0, 0
+  index: -1
+earring_R_add
+  rotate: true
+  xy: 1093, 302
+  size: 54, 112
+  orig: 54, 112
+  offset: 0, 0
+  index: -1
+eye_L
+  rotate: false
+  xy: 1901, 240
+  size: 61, 35
+  orig: 61, 35
+  offset: 0, 0
+  index: -1
+eye_R
+  rotate: false
+  xy: 780, 15
+  size: 45, 33
+  orig: 45, 33
+  offset: 0, 0
+  index: -1
+forearm_R
+  rotate: true
+  xy: 1596, 373
+  size: 201, 217
+  orig: 201, 217
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 1815, 368
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1
+hair_1
+  rotate: false
+  xy: 1811, 137
+  size: 88, 138
+  orig: 88, 138
+  offset: 0, 0
+  index: -1
+hair_2
+  rotate: false
+  xy: 1679, 91
+  size: 130, 184
+  orig: 130, 184
+  offset: 0, 0
+  index: -1
+hair_3
+  rotate: true
+  xy: 1514, 277
+  size: 94, 192
+  orig: 94, 192
+  offset: 0, 0
+  index: -1
+hand_R
+  rotate: true
+  xy: 1931, 798
+  size: 224, 103
+  orig: 224, 103
+  offset: 0, 0
+  index: -1
+hand_R_shadow
+  rotate: false
+  xy: 1602, 576
+  size: 224, 103
+  orig: 224, 103
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1520, 94
+  size: 157, 181
+  orig: 157, 181
+  offset: 0, 0
+  index: -1
+jewellery
+  rotate: false
+  xy: 2, 2
+  size: 68, 86
+  orig: 68, 86
+  offset: 0, 0
+  index: -1
+jewellery_add
+  rotate: false
+  xy: 72, 2
+  size: 68, 86
+  orig: 68, 86
+  offset: 0, 0
+  index: -1
+jewellery_shadow
+  rotate: false
+  xy: 1622, 19
+  size: 53, 73
+  orig: 53, 73
+  offset: 0, 0
+  index: -1
+lip_bottom
+  rotate: false
+  xy: 1942, 610
+  size: 52, 20
+  orig: 52, 20
+  offset: 0, 0
+  index: -1
+lip_top
+  rotate: false
+  xy: 1828, 659
+  size: 52, 20
+  orig: 52, 20
+  offset: 0, 0
+  index: -1
+necklace1
+  rotate: false
+  xy: 1931, 715
+  size: 115, 81
+  orig: 115, 81
+  offset: 0, 0
+  index: -1
+necklace1_add
+  rotate: false
+  xy: 1931, 632
+  size: 115, 81
+  orig: 115, 81
+  offset: 0, 0
+  index: -1
+necklace2
+  rotate: true
+  xy: 1514, 378
+  size: 42, 73
+  orig: 42, 73
+  offset: 0, 0
+  index: -1
+necklace3
+  rotate: true
+  xy: 1811, 101
+  size: 34, 75
+  orig: 34, 75
+  offset: 0, 0
+  index: -1
+nemes
+  rotate: false
+  xy: 684, 659
+  size: 457, 363
+  orig: 457, 363
+  offset: 0, 0
+  index: -1
+nemes_add
+  rotate: false
+  xy: 1143, 659
+  size: 457, 363
+  orig: 457, 363
+  offset: 0, 0
+  index: -1
+pectoral
+  rotate: false
+  xy: 1209, 251
+  size: 303, 169
+  orig: 303, 169
+  offset: 0, 0
+  index: -1
+pectoral_add
+  rotate: true
+  xy: 922, 53
+  size: 303, 169
+  orig: 303, 169
+  offset: 0, 0
+  index: -1
+pectoral_shadow
+  rotate: false
+  xy: 608, 50
+  size: 312, 179
+  orig: 312, 179
+  offset: 0, 0
+  index: -1
+pupil_L
+  rotate: false
+  xy: 1093, 278
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+pupil_R
+  rotate: false
+  xy: 1093, 278
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+pupil_add
+  rotate: false
+  xy: 197, 66
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+shoulder_R
+  rotate: true
+  xy: 279, 23
+  size: 267, 327
+  orig: 267, 327
+  offset: 0, 0
+  index: -1
+skirt1
+  rotate: false
+  xy: 1210, 422
+  size: 384, 235
+  orig: 384, 235
+  offset: 0, 0
+  index: -1
+teeth
+  rotate: false
+  xy: 1265, 49
+  size: 56, 28
+  orig: 56, 28
+  offset: 0, 0
+  index: -1

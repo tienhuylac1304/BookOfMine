@@ -150,7 +150,7 @@
     "_priority": 1073741824,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 373.5059331175836,
+    "_orthoHeight": 360,
     "_near": 0,
     "_far": 2000,
     "_color": {
@@ -486,7 +486,7 @@
     "_prefab": null,
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": -173,
+      "x": -442.6675,
       "y": 0,
       "z": 0
     },
@@ -499,8 +499,8 @@
     },
     "_lscale": {
       "__type__": "cc.Vec3",
-      "x": -1,
-      "y": 1,
+      "x": -0.75,
+      "y": 0.75,
       "z": 1
     },
     "_layer": 33554432,
@@ -523,8 +523,8 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 447,
-      "height": 652
+      "width": 583.11,
+      "height": 926.63
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
@@ -544,7 +544,7 @@
     "__prefab": null,
     "_alignFlags": 10,
     "_target": null,
-    "_left": 20,
+    "_left": -240,
     "_right": 700,
     "_top": 34,
     "_bottom": 34,
@@ -563,7 +563,7 @@
     "_id": "eaDVbeFuVHdYeU6yuditHj"
   },
   {
-    "__type__": "cc.Sprite",
+    "__type__": "sp.Skeleton",
     "_name": "",
     "_objFlags": 0,
     "node": {
@@ -581,24 +581,25 @@
       "b": 255,
       "a": 255
     },
-    "_spriteFrame": {
-      "__uuid__": "85e5af28-6aa5-4c47-bdfc-cdccb7b8d9f7@f9941",
-      "__expectedType__": "cc.SpriteFrame"
+    "loop": true,
+    "_timeScale": 1,
+    "_useTint": false,
+    "_preCacheMode": 0,
+    "_cacheMode": 0,
+    "_defaultCacheMode": 0,
+    "_debugBones": false,
+    "_debugSlots": false,
+    "_skeletonData": {
+      "__uuid__": "66b32573-7f1e-472f-a022-2219492adedf",
+      "__expectedType__": "sp.SkeletonData"
     },
-    "_type": 0,
-    "_fillType": 0,
-    "_sizeMode": 1,
-    "_fillCenter": {
-      "__type__": "cc.Vec2",
-      "x": 0,
-      "y": 0
-    },
-    "_fillStart": 0,
-    "_fillRange": 0,
-    "_isTrimmedMode": true,
-    "_useGrayscale": false,
-    "_atlas": null,
-    "_id": "898mKS7tJBArI2aA9zHb6t"
+    "_premultipliedAlpha": true,
+    "defaultSkin": "default",
+    "defaultAnimation": "animation",
+    "_enableBatch": false,
+    "_sockets": [],
+    "_debugMesh": false,
+    "_id": "6cnpL4S+ZCY6BOcF8Gygfy"
   },
   {
     "__type__": "cc.Node",
