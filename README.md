@@ -7,7 +7,6 @@ A web game developed with Cocos. Try to open all the safe tiles to win!
 🔗 **Play the game here:**  
 https://tienhuylac1304.github.io/BookOfMineDemo/
 
----
 
 ## 🚀 Features 
 
